@@ -4,6 +4,7 @@ import type {
   LoggingConfigurationResponse,
   LoggingExport,
   LoggingImportResult,
+  LogSourceRoute,
   LogType,
   SetIgnoredChannelsRequest,
   BulkUpdateLogChannelsRequest,
@@ -57,6 +58,13 @@ export const loggingApi = {
       `logging/${guildId}/ignored-channels`,
       "PUT",
       request,
+    ),
+
+  setSourceRoutes: (guildId: bigint, routes: LogSourceRoute[]) =>
+    apiRequest<{ success: boolean; sourceRoutes: LogSourceRoute[] }>(
+      `logging/${guildId}/source-routes`,
+      "PUT",
+      { routes },
     ),
 
   clearIgnoredChannels: (guildId: bigint) =>
