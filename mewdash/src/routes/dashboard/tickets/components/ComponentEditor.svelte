@@ -387,6 +387,7 @@
       <MessageField
         value={detail.openMessageJson}
         previewTitle={m.tickets.openMessageTitle()}
+        hideTitle
         icon="fa-ticket"
         {user}
         placeholder={m.tickets.openMessagePlaceholder()}

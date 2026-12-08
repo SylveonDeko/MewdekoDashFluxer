@@ -523,6 +523,7 @@
       id="rolemenu-message"
       bind:value={draft.message}
       previewTitle={m.roleMenus.editorMessagePreviewTitle()}
+      hideTitle
       previewDescription={m.roleMenus.editorMessagePreviewDescription()}
       icon="fa-list-ul"
       allowContent={true}

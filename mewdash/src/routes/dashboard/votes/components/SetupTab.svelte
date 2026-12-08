@@ -282,6 +282,7 @@
       <MessageField
         value={message}
         previewTitle={m.votes.pageMessageTitle()}
+        hideTitle
         icon="fa-circle-check"
         {user}
         {placeholders}

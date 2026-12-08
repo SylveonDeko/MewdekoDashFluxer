@@ -96,6 +96,7 @@
     <MessageField
       value={setting.message}
       previewTitle={title}
+      hideTitle
       {user}
       icon={kind === "dmgreet" ? "fa-envelope" : "fa-comment"}
       card={{ guildId, target: kind, ownerId: 0, autoSave, onerror }}
